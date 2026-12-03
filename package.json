@@ -1,0 +1,14 @@
+{
+  "name": "git-example-static-site",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Static HTML/CSS/JS site with Node build for Vercel",
+  "scripts": {
+    "build": "node scripts/build-static.mjs",
+    "dev": "npx --package serve serve . --config serve.json",
+    "start": "npx serve dist"
+  },
+  "dependencies": {
+    "pdf-parse": "^1.1.1"
+  }
+}
