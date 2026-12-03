@@ -4,7 +4,7 @@
   "version": "1.0.0",
   "description": "Static HTML/CSS/JS site with Node build for Vercel",
   "scripts": {
-    "build": "node scripts/build-static.mjs",
+    "build": "node build.mjs",
     "dev": "npx --package serve serve . --config serve.json",
     "start": "npx serve dist"
   },
