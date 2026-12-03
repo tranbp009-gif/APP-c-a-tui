@@ -1,0 +1,77 @@
+﻿<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#eaf2ef">
+  <title>Web của Trân</title>
+  <link rel="stylesheet" href="weather.css">
+  <link rel="icon" href="data:,">
+</head>
+<body>
+  <div class="page-shell">
+    <header class="topbar">
+      <a class="brand" href="weather.html">
+        <span class="brand-icon"></span> Web của Trân</a>
+      <span class="top-note"><span class="live-dot"></span> DỰ BÁO THỜI TIẾT MỖI NGÀY</span>
+    </header>
+
+    <main>
+      <div class="intro">
+        <div>
+        <p class="eyebrow">XIN CHÀO, NGÀY MỚI</p>
+        <h1>Hôm nay trời thế nào?</h1>
+        </div>
+    </div>
+
+      <section class="weather-card" aria-labelledby="weather-title">
+        <div class="card-top">
+            <span class="card-label">
+                <span class="live-dot"></span> THỜI TIẾT HIỆN TẠI</span></div>
+
+        <div class="weather-main">
+          <div class="weather-info">
+            <h2 id="weather-title">Thời tiết 
+                <span id="place">Đà Nẵng</span>
+            </h2>
+            <div class="temperature">
+            <span id="temperature">--</span><span class="degree">°</span>
+            </div>
+            <p id="date" class="date"></p>
+            <p id="condition" class="condition"></p>
+         </div>
+        </div>
+
+        <div class="card-bottom">
+            <div class="metric">
+                <div>
+                    <span class="metric-label">TỐC ĐỘ GIÓ</span>
+                    <strong>
+                        <span id="wind">--</span> <small>km/h</small>
+                    </strong>
+                </div>
+            </div>
+            <div class="metric">
+                <div>
+                    <span class="metric-label">KHẢ NĂNG MƯA HÔM NAY</span>
+                    <strong><span id="rain">--</span><small>%</small></strong>
+                </div>
+            </div>
+            <div class="updated">CẬP NHẬT GẦN NHẤT <span id="updated">--:--</span></div>
+        </div>
+      </section>
+      <div class="lower-grid">
+        <section class="advice-card">
+            <div>
+                <p class="eyebrow"> LỜI NHẮC CỦA HÔM NAY</p>
+                <p id="advice" class="advice-text"></p>
+            </div>
+        </section>
+    </section>
+</div>
+      <p id="status" class="status" role="status" aria-live="polite"></p>
+    </main>
+  </div>
+  <script src="weather.js"></script>
+</body>
+</html>

@@ -1,0 +1,276 @@
+
+/* Màu sắc và kiểu chữ chung */
+:root {
+  font-family: 'DM Sans', sans-serif;
+  color: #243e38;
+  background: #f5f7f3;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: radial-gradient(circle at 88% 12%, #e9f1e8, transparent 28%), #f5f7f3;
+}
+
+.page-shell {
+  max-width: 1320px;
+  margin: 0 auto;
+  padding: 0 64px;
+}
+
+/* Thanh đầu trang */
+.topbar {
+  height: 92px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid #dce5dc;
+}
+
+.brand {
+  color: #274b40;
+  font: 700 22px 'Playfair Display', serif;
+  text-decoration: none;
+}
+
+.brand-light {
+  color: #9daea1;
+  font: 400 12px 'DM Sans', sans-serif;
+}
+
+.top-note,
+.card-label,
+.eyebrow,
+.metric-label,
+.updated {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.top-note {
+  color: #8c9e90;
+}
+
+.live-dot {
+  display: inline-block;
+  width: 7px;
+  height: 7px;
+  margin-right: 8px;
+  border-radius: 50%;
+  background: #8ab696;
+  vertical-align: 1px;
+}
+
+/* Lời chào */
+main {
+  padding-top: 49px;
+}
+
+.intro {
+  margin-bottom: 30px;
+}
+
+.eyebrow {
+  margin: 0 0 12px;
+  color: #8a9d8c;
+}
+
+h1,
+h2 {
+  margin-top: 0;
+  font-family: 'Playfair Display', serif;
+  font-weight: 600;
+}
+
+h1 {
+  margin-bottom: 9px;
+  font-size: 42px;
+  letter-spacing: -1.3px;
+}
+
+/* Thẻ thời tiết */
+.weather-card {
+  padding: 25px 32px 0;
+  overflow: hidden;
+  border: 1px solid #d6e6d8;
+  border-radius: 18px;
+  background: #e3efe5;
+}
+
+.card-label {
+  color: #678773;
+}
+
+.weather-main {
+  min-height: 270px;
+}
+
+.weather-info {
+  padding: 22px 0;
+}
+
+.weather-info h2 {
+  margin-bottom: 8px;
+  font-size: 29px;
+}
+
+.temperature {
+  margin-top: 20px;
+  color: #27483a;
+  font-size: 100px;
+  font-weight: 500;
+  letter-spacing: -7px;
+  line-height: 1;
+}
+
+.degree {
+  font-size: 60px;
+  letter-spacing: 0;
+  vertical-align: top;
+}
+
+.date {
+  margin: 14px 0 0;
+  color: #819889;
+  font-size: 13px;
+  text-transform: capitalize;
+}
+
+.condition {
+  margin: 10px 0 0;
+  color: #557966;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.condition::before {
+  content: '●';
+  margin-right: 8px;
+  color: #dfb16e;
+  font-size: 12px;
+}
+
+/* Gió, mưa và thời gian cập nhật */
+.card-bottom {
+  display: flex;
+  align-items: center;
+  gap: 85px;
+  padding: 21px 0;
+  border-top: 1px solid #cbdfcf;
+}
+
+.metric-label {
+  display: block;
+  margin-bottom: 5px;
+  color: #789482;
+  font-size: 9px;
+}
+
+.metric strong {
+  font-size: 17px;
+}
+
+.metric small {
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.updated {
+  margin-left: auto;
+  color: #819c88;
+  font-size: 9px;
+}
+
+.updated span {
+  margin-left: 8px;
+  color: #65826d;
+}
+
+/* Lời nhắc và trạng thái tải */
+.lower-grid {
+  margin-top: 18px;
+}
+
+.advice-card {
+  min-height: 130px;
+  padding: 25px 28px;
+  border: 1px solid #e2e9df;
+  border-radius: 16px;
+  background: #fffdf7;
+}
+
+.advice-card .eyebrow {
+  color: #aa9676;
+}
+
+.advice-text {
+  margin: 0;
+  color: #718574;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.status {
+  min-height: 20px;
+  margin: 12px 0 0;
+  color: #718c78;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+/* Điều chỉnh cho màn hình điện thoại */
+@media (max-width: 700px) {
+  .page-shell {
+    padding: 0 20px;
+  }
+
+  .topbar {
+    height: 72px;
+  }
+
+  .top-note {
+    display: none;
+  }
+
+  main {
+    padding-top: 36px;
+  }
+
+  h1 {
+    font-size: 32px;
+  }
+
+  .weather-card {
+    padding: 20px 20px 0;
+  }
+
+  .weather-main {
+    min-height: 240px;
+  }
+
+  .weather-info h2 {
+    font-size: 24px;
+  }
+
+  .temperature {
+    font-size: 80px;
+  }
+
+  .degree {
+    font-size: 48px;
+  }
+
+  .card-bottom {
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+
+  .updated {
+    width: 100%;
+    margin-left: 0;
+  }
+}
